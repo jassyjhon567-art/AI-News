@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upgrading GBase 8a from V86 to V953 via an Intermediate V952 Release | AI News</title>
+<meta name="description" content="V86 of the China-domestically developed GBase 8a MPP database from GBASE is more than six years old, and as of 2024-01-24 it cannot be upgraded straight to V953. The supported...">
+<meta name="keywords" content="upgrading, gbase, via, intermediate, release">
+<link rel="canonical" href="https://jassyjhon567-art.github.io/AI-News/posts/en/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.html">
+<meta property="og:title" content="Upgrading GBase 8a from V86 to V953 via an Intermediate V952 Release">
+<meta property="og:description" content="V86 of the China-domestically developed GBase 8a MPP database from GBASE is more than six years old, and as of 2024-01-24 it cannot be upgraded straight to V953. The supported...">
+<meta property="og:image" content="https://jassyjhon567-art.github.io/AI-News/images/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.jpg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jassyjhon567-art.github.io/AI-News/posts/en/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Upgrading GBase 8a from V86 to V953 via an Intermediate V952 Release">
+<meta name="twitter:description" content="V86 of the China-domestically developed GBase 8a MPP database from GBASE is more than six years old, and as of 2024-01-24 it cannot be upgraded straight to V953. The supported...">
+<meta name="twitter:image" content="https://jassyjhon567-art.github.io/AI-News/images/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.jpg">
+<link rel="alternate" hreflang="bn" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.html">
+<link rel="alternate" hreflang="x-default" href="https://jassyjhon567-art.github.io/AI-News/posts/en/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.html">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Upgrading GBase 8a from V86 to V953 via an Intermediate V952 Release", "description": "V86 of the China-domestically developed GBase 8a MPP database from GBASE is more than six years old, and as of 2024-01-24 it cannot be upgraded straight to V953. The supported...", "image": ["https://jassyjhon567-art.github.io/AI-News/images/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.jpg"], "datePublished": "2026-11-30T06:30:53Z", "dateModified": "2026-11-30T06:30:53Z", "inLanguage": "en", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jassyjhon567-art.github.io/AI-News/posts/en/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.html"}, "author": {"@type": "Organization", "name": "AI News"}, "publisher": {"@type": "Organization", "name": "AI News", "logo": {"@type": "ImageObject", "url": "https://jassyjhon567-art.github.io/AI-News/images/logo.png"}}}
+</script>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --card: #131722;
+    --accent: #6c5ce7;
+    --accent-glow: #a29bfe;
+    --text: #e6e6f0;
+    --muted: #9aa0b4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .wrap { padding: 2.5rem; }
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  .nav a {
+    color: var(--accent-glow);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .lang-badge {
+    background: var(--card);
+    border: 1px solid #262b3d;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+  .content p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+    color: var(--text);
+  }
+  .summary {
+    font-style: italic;
+    color: var(--muted);
+    border-left: 3px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .cta-wrap {
+    text-align: center;
+    margin: 3rem 0 1.5rem;
+  }
+  .original-btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent-glow));
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    box-shadow: 0 0 20px rgba(108, 92, 231, 0.6), 0 0 40px rgba(108, 92, 231, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .original-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 28px rgba(108, 92, 231, 0.85), 0 0 55px rgba(108, 92, 231, 0.45);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="../../index.html">&larr; AI News</a>
+    <a class="lang-badge" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.html">বাংলা</a>
+  </div>
+  <h1>Upgrading GBase 8a from V86 to V953 via an Intermediate V952 Release</h1>
+  <div class="meta">dev.to &middot; Mon, 30 Nov 2026 06:17:14 +0000</div>
+  <img class="hero-img" src="../../images/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release.jpg" alt="Upgrading GBase 8a from V86 to V953 via an Intermediate V952 Release" referrerpolicy="no-referrer"
+       onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1200&h=675&fit=crop';">
+  <p class="summary">V86 of the China-domestically developed GBase 8a MPP database from GBASE is more than six years old, and as of 2024-01-24 it cannot be upgraded straight to V953. The supported...</p>
+  <div class="content">
+    <p>V86 of the China-domestically developed GBase 8a MPP database from GBASE is more than six years old, and as of 2024-01-24 it cannot be upgraded straight to V953. The supported path goes through V952 first. This post records a two-hop upgrade: V86 to V952, then V952 to V953. Environment A single-node 862Build43 cluster. gcadmin shows one coordinator and one data node, both at 10.0.2.181 : [root@anolios86-1 ~]# gcadmin CLUSTER STATE: ACTIVE CLUSTER MODE: NORMAL ================================================================= | GBASE COORDINATOR CLUSTER INFORMATION | ================================================================= | NodeName | IpAddress |gcware |gcluster |DataState | ----------------------------------------------------------------- | coordinator1 | 10.0.2.181 | OPEN | OPEN | 0 | ----------------------------------------------------------------- ============================================================= | GBASE DATA CLUSTER INFORMATION | ============================================================= |NodeName | IpAddress |gnode |syncserver |DataState | ------------------------------------------------------------- | node1 | 10.0.2.181 | OPEN | OPEN | 0 | ------------------------------------------------------------- [root@anolios86-1 ~]# Stage 1: V86 to V952 The intermediate build is 9.5.2.43.5 . Stop the V86 cluster [root@anolios86-1 ~]# service gcware stop Stopping GCMonit success! Signaling GCRECOVER (gcrecover) to terminate: [ OK ] Waiting for gcrecover services to unload:... [ OK ] Signaling GCSYNC (gc_sync_server) to terminate: [ OK ] Waiting for gc_sync_server services to unload: [ OK ] Signaling GCLUSTERD to terminate: [ OK ] Waiting for gclusterd services to unload:.......... [ OK ] Signaling GBASED to terminate: [ OK ] Waiting for gbased services to unload:... [ OK ] Signaling GCWARE (gcware) to terminate: [ OK ] Waiting for gcware services to unload:. [ OK ] [root@anolios86-1 ~] Write the V952 upgrade configuration demo.options for this hop keeps the original coordinate node IDs: [root@anolios86-1 gcinstall_95243.5] # cat demo.options installPrefix = / opt coordinateHost = 10.0 . 2.181 coordinateHostNodeID = 234 , 235 , 237 dataHost = 10.0 . 2.181 #existCoordinateHost = #existDataHost = dbaUser = gbase dbaGroup = gbase dbaPwd = 'gbase1234' rootPwd = '864263' #dbRootPwd = '' #rootPwdFile = rootPwd.json [root@anolios86-1 gcinstall_95243.5] # Run the upgrade and verify [gbase@anolios86-1 gcinstall_95243.5]$ ./gcinstall.py -U --silent=demo.options ********************************************************************************* Thank you for choosing GBase product! ... Do you accept the above licence agreement ([Y,y]/[N,n])? y ... 10.0.2.181 Upgrade gcluster. 10.0.2.181 install cluster on host 10.0.2.181 successfully. Starting all gcluster nodes... Init Cluster Status Monit Plugin... upgrade Successfully. [gbase@anolios86-1 gcinstall_95243.5]$ source /home/gbase/.gbase_profile gbase&gt; select version(); +----------------------+ | version() | +----------------------+ | 9.5.2.43.5124aede18e | +----------------------+ 1 row in set (Elapsed: 00:00:00.00) gbase&gt; select * from testdb.td; +---------------------+ | d | +---------------------+ | 2024-01-04 10:47:49 | +---------------------+ 1 row in set (Elapsed: 00:00:00.05) The existing user table is still readable after the hop. Stage 2: V952 to V953 Stopping, configuring, upgrading and verifying are shown together here. [gbase@anolios86-1 gcinstall_95243.5]$ gcluster_services all stop Stopping GCMonit success! Stopping gcrecover : [ OK ] Stopping gcluster : [ OK ] Stopping gcware : [ OK ] Stopping gbase : [ OK ] Stopping syncserver : [ OK ] The V953 demo.options adds gcwareHost / gcwareHostNodeID and moves the original IDs there, while coordinateHostNodeID becomes the new single ID: [gbase@anolios86-1 gcinstall_95328.12] $ cat demo . options installPrefix = / opt coordinateHost = 10.0 . 2.181 coordinateHostNodeID = 181 dataHost = 10.0 . 2.181 #existCoordinateHost = #existDataHost = #existGcwareHost= gcwareHost = 10.0 . 2.181 gcwareHostNodeID = 234 , 235 , 237 dbaUser = gbase dbaGroup = gbase dbaPwd = 'gbase1234' rootPwd = '864263' #dbRootPwd = '' #rootPwdFile = rootPwd.json #characterSet = utf8 #sshPort = 22 [gbase@anolios86-1 gcinstall_95328.12]$ ./gcinstall.py --silent=demo.options -U --generalDBUser=root --generalDBPwd='' ... Refreshing snapshot,please wait... 240124 09:44:10 [GCWARE] connect to 10.0.2.181 error:connect 10.0.2.181:5919 error, Connection refused 240124 09:44:11 [GCWARE] connect to 10.0.2.181 error:connect 10.0.2.181:5919 error, Connection refused 240124 09:44:12 [GCWARE] gbccs_service_connect fail to get process id 240124 09:44:12 [GCWARE] connect to 10.0.2.181 error:connect 10.0.2.181:5919 error, Connection refused 240124 09:44:13 [GCWARE] gbccs_service_connect fail to get process id 240124 09:44:13 [GCWARE] connect to 10.0.2.181 error:connect 10.0.2.181:5919 error, Connection refused 240124 09:44:14 [GCWARE] gbccs_service_connect fail to get process id Connection gcware successfully,get all nodes status end. Refresh snapshot successfully. Environmental Checking on cluster nodes. checking rpms ... checking Cgconfig service parse extendCfg.xml CoordinateHost: 10.0.2.181 DataHost: 10.0.2.181 GcwareHost: 10.0.2.181 Are you sure to upgrade GCluster on these nodes ([Y,y]/[N,n])? 10.0.2.181 install gcware and cluster on host 10.0.2.181 successfully. Starting all gcluster nodes ... check database user and password ... check database user and password successful Init Cluster Status Monit Plugin... upgrade Successfully. The Connection refused lines are transient: the installer is waiting for gcware to come back up, and it retries until Connection gcware successfully appears. Final verification: gbase&gt; select version(); +-----------------------+ | version() | +-----------------------+ | 9.5.3.28.12509af275af | +-----------------------+ 1 row in set (Elapsed: 00:00:00.00) gbase&gt; select * from testdb.td; +---------------------+ | d | +---------------------+ | 2024-01-04 10:47:49 | +---------------------+ 1 row in set (Elapsed: 00:00:00.02) Going forward, the intermediate V952 build should be 9.5.2.41 or newer , and a future release may allow a direct V86-to-V953 jump. Keep a rollback image of the V86 node before starting, and verify select version() plus a real table query after each hop — a gbase cluster that only reports ACTIVE in gcadmin has not proven that the database survived the metadata changes. When a gbase deployment spans several major versions, plan that extra hop into the maintenance window from the start.</p>
+    <p>The report highlights key developments related to "Upgrading GBase 8a from V86 to V953 via an Intermediate V952 Release", offering context for readers who want to understand the broader implications of this story as it continues to unfold.</p>
+    <p>Readers interested in the full details, including direct quotes and additional context, are encouraged to consult the original source linked at the end of this article.</p>
+  </div>
+  <div class="cta-wrap">
+    <a class="original-btn" href="https://dev.to/michaelfv/upgrading-gbase-8a-from-v86-to-v953-via-an-intermediate-v952-release-17e9" target="_blank" rel="noopener noreferrer">
+      Read More &mdash; Original Article
+    </a>
+  </div>
+  <footer>&copy; 2026 AI News &mdash; Automated AI &amp; Tech News Platform</footer>
+</div>
+</body>
+</html>
