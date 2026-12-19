@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Building a Reliable Word-Game Scorer: Mastering the Two-Pass Rule and Test Suites | AI News</title>
+<meta name="description" content="Developers can eliminate confusing duplicate-letter bugs in word puzzle games by implementing a disciplined two-pass scoring algorithm and robust test cases to maintain clue accuracy.">
+<meta name="keywords" content="building, reliable, word, game, scorer, mastering, two, pass, rule, test, suites">
+<link rel="canonical" href="https://jassyjhon567-art.github.io/AI-News/posts/en/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">
+<meta property="og:title" content="Building a Reliable Word-Game Scorer: Mastering the Two-Pass Rule and Test Suites">
+<meta property="og:description" content="Developers can eliminate confusing duplicate-letter bugs in word puzzle games by implementing a disciplined two-pass scoring algorithm and robust test cases to maintain clue accuracy.">
+<meta property="og:image" content="https://jassyjhon567-art.github.io/AI-News/images/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.jpg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jassyjhon567-art.github.io/AI-News/posts/en/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Building a Reliable Word-Game Scorer: Mastering the Two-Pass Rule and Test Suites">
+<meta name="twitter:description" content="Developers can eliminate confusing duplicate-letter bugs in word puzzle games by implementing a disciplined two-pass scoring algorithm and robust test cases to maintain clue accuracy.">
+<meta name="twitter:image" content="https://jassyjhon567-art.github.io/AI-News/images/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.jpg">
+<link rel="alternate" hreflang="bn" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">
+<link rel="alternate" hreflang="x-default" href="https://jassyjhon567-art.github.io/AI-News/posts/en/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Building a Reliable Word-Game Scorer: Mastering the Two-Pass Rule and Test Suites", "description": "Developers can eliminate confusing duplicate-letter bugs in word puzzle games by implementing a disciplined two-pass scoring algorithm and robust test cases to maintain clue accuracy.", "image": ["https://jassyjhon567-art.github.io/AI-News/images/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.jpg"], "datePublished": "2026-12-19T11:36:34Z", "dateModified": "2026-12-19T11:36:34Z", "inLanguage": "en", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jassyjhon567-art.github.io/AI-News/posts/en/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html"}, "author": {"@type": "Organization", "name": "AI News"}, "publisher": {"@type": "Organization", "name": "AI News", "logo": {"@type": "ImageObject", "url": "https://jassyjhon567-art.github.io/AI-News/images/logo.png"}}}
+</script>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --card: #131722;
+    --accent: #6c5ce7;
+    --accent-glow: #a29bfe;
+    --text: #e6e6f0;
+    --muted: #9aa0b4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .wrap { padding: 2.5rem; }
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  .nav a {
+    color: var(--accent-glow);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .lang-badge {
+    background: var(--card);
+    border: 1px solid #262b3d;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+  .content p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+    color: var(--text);
+  }
+  .summary {
+    font-style: italic;
+    color: var(--muted);
+    border-left: 3px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .cta-wrap {
+    text-align: center;
+    margin: 3rem 0 1.5rem;
+  }
+  .original-btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent-glow));
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    box-shadow: 0 0 20px rgba(108, 92, 231, 0.6), 0 0 40px rgba(108, 92, 231, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .original-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 28px rgba(108, 92, 231, 0.85), 0 0 55px rgba(108, 92, 231, 0.45);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="../../index.html">&larr; AI News</a>
+    <a class="lang-badge" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">বাংলা</a>
+  </div>
+  <h1>Building a Reliable Word-Game Scorer: Mastering the Two-Pass Rule and Test Suites</h1>
+  <div class="meta">dev.to &middot; Sat, 19 Dec 2026 11:25:04 +0000</div>
+  <img class="hero-img" src="../../images/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.jpg" alt="Building a Reliable Word-Game Scorer: Mastering the Two-Pass Rule and Test Suites" referrerpolicy="no-referrer"
+       onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1200&h=675&fit=crop';">
+  <p class="summary">Developers can eliminate confusing duplicate-letter bugs in word puzzle games by implementing a disciplined two-pass scoring algorithm and robust test cases to maintain clue accuracy.</p>
+  <div class="content">
+    <p>Developing a scoring engine for a five-letter word deduction game seems trivial at first glance, but a naive single-pass loop often introduces frustrating bugs. When novice developers check letters sequentially, duplicate letters in a guess frequently trigger multiple yellow clues against a target word that contains only one copy. This misleading feedback breaks the logical foundation players depend upon, leading them to deduce incorrect letter frequencies and causing avoidable losses. In game design, where trust in clues is paramount, such discrepancies quickly draw harsh criticism from the community.</p>
+    <p>To resolve this issue, engineers rely on an elegant two-pass scoring algorithm that tracks letter frequencies accurately. In the first pass, the system tallies the occurrences of every letter in the hidden target word and identifies exact-position matches, marking them green while decrementing the tally. During the second pass, the algorithm evaluates remaining positions to assign yellow markers only if the corresponding letter still has an available count in the budget, marking the rest grey. This straightforward method ensures an essential invariant: the total number of green and yellow tiles never exceeds the actual count of that letter in the answer.</p>
+    <p>Beyond basic evaluation, developers must write thorough tests covering duplicate guesses, strict single-copy constraints, and uniform letter entries before refining the user interface. Reliable scoring also serves as the bedrock for advanced features, such as strict hard modes that enforce using previously revealed clues, custom shareable puzzles, and persistent player statistics. Maintaining a single source of truth for clue history and game state prevents discrepancies, ensuring the game remains fair, consistent, and satisfying for deductive puzzle enthusiasts.</p>
+  </div>
+  <div class="cta-wrap">
+    <a class="original-btn" href="https://dev.to/infinitewardle/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest-l50" target="_blank" rel="noopener noreferrer">
+      Read More &mdash; Original Article
+    </a>
+  </div>
+  <footer>&copy; 2026 AI News &mdash; Automated AI &amp; Tech News Platform</footer>
+</div>
+</body>
+</html>

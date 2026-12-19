@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>শব্দ-খেলার নির্ভুল স্কোরার তৈরি: টু-পাস নিয়ম ও নির্ভরযোগ্য পরীক্ষার কৌশল | AI News</title>
+<meta name="description" content="শব্দ মেলানোর খেলায় বিভ্রান্তিকর ডুপ্লিকেট বর্ণের ত্রুটি দূর করতে টু-পাস স্কোরিং অ্যালগরিদম ও সুনির্দিষ্ট টেস্ট কেস ব্যবহার করা অত্যন্ত জরুরি।">
+<meta name="keywords" content="শব্দ, খেলার, নির্ভুল, স্কোরার, তৈরি, পাস, নিয়ম, নির্ভরযোগ্য, পরীক্ষার, কৌশল">
+<link rel="canonical" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">
+<meta property="og:title" content="শব্দ-খেলার নির্ভুল স্কোরার তৈরি: টু-পাস নিয়ম ও নির্ভরযোগ্য পরীক্ষার কৌশল">
+<meta property="og:description" content="শব্দ মেলানোর খেলায় বিভ্রান্তিকর ডুপ্লিকেট বর্ণের ত্রুটি দূর করতে টু-পাস স্কোরিং অ্যালগরিদম ও সুনির্দিষ্ট টেস্ট কেস ব্যবহার করা অত্যন্ত জরুরি।">
+<meta property="og:image" content="https://jassyjhon567-art.github.io/AI-News/images/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.jpg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jassyjhon567-art.github.io/AI-News/posts/bn/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">
+<meta property="og:locale" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="শব্দ-খেলার নির্ভুল স্কোরার তৈরি: টু-পাস নিয়ম ও নির্ভরযোগ্য পরীক্ষার কৌশল">
+<meta name="twitter:description" content="শব্দ মেলানোর খেলায় বিভ্রান্তিকর ডুপ্লিকেট বর্ণের ত্রুটি দূর করতে টু-পাস স্কোরিং অ্যালগরিদম ও সুনির্দিষ্ট টেস্ট কেস ব্যবহার করা অত্যন্ত জরুরি।">
+<meta name="twitter:image" content="https://jassyjhon567-art.github.io/AI-News/images/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.jpg">
+<link rel="alternate" hreflang="en" href="https://jassyjhon567-art.github.io/AI-News/posts/en/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">
+<link rel="alternate" hreflang="x-default" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "শব্দ-খেলার নির্ভুল স্কোরার তৈরি: টু-পাস নিয়ম ও নির্ভরযোগ্য পরীক্ষার কৌশল", "description": "শব্দ মেলানোর খেলায় বিভ্রান্তিকর ডুপ্লিকেট বর্ণের ত্রুটি দূর করতে টু-পাস স্কোরিং অ্যালগরিদম ও সুনির্দিষ্ট টেস্ট কেস ব্যবহার করা অত্যন্ত জরুরি।", "image": ["https://jassyjhon567-art.github.io/AI-News/images/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.jpg"], "datePublished": "2026-12-19T11:36:34Z", "dateModified": "2026-12-19T11:36:34Z", "inLanguage": "bn", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jassyjhon567-art.github.io/AI-News/posts/bn/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html"}, "author": {"@type": "Organization", "name": "AI News"}, "publisher": {"@type": "Organization", "name": "AI News", "logo": {"@type": "ImageObject", "url": "https://jassyjhon567-art.github.io/AI-News/images/logo.png"}}}
+</script>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --card: #131722;
+    --accent: #6c5ce7;
+    --accent-glow: #a29bfe;
+    --text: #e6e6f0;
+    --muted: #9aa0b4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .wrap { padding: 2.5rem; }
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  .nav a {
+    color: var(--accent-glow);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .lang-badge {
+    background: var(--card);
+    border: 1px solid #262b3d;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+  .content p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+    color: var(--text);
+  }
+  .summary {
+    font-style: italic;
+    color: var(--muted);
+    border-left: 3px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .cta-wrap {
+    text-align: center;
+    margin: 3rem 0 1.5rem;
+  }
+  .original-btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent-glow));
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    box-shadow: 0 0 20px rgba(108, 92, 231, 0.6), 0 0 40px rgba(108, 92, 231, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .original-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 28px rgba(108, 92, 231, 0.85), 0 0 55px rgba(108, 92, 231, 0.45);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="../../index.html">&larr; AI News</a>
+    <a class="lang-badge" href="https://jassyjhon567-art.github.io/AI-News/posts/en/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.html">English</a>
+  </div>
+  <h1>শব্দ-খেলার নির্ভুল স্কোরার তৈরি: টু-পাস নিয়ম ও নির্ভরযোগ্য পরীক্ষার কৌশল</h1>
+  <div class="meta">dev.to &middot; Sat, 19 Dec 2026 11:25:04 +0000</div>
+  <img class="hero-img" src="../../images/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest.jpg" alt="শব্দ-খেলার নির্ভুল স্কোরার তৈরি: টু-পাস নিয়ম ও নির্ভরযোগ্য পরীক্ষার কৌশল" referrerpolicy="no-referrer"
+       onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1200&h=675&fit=crop';">
+  <p class="summary">শব্দ মেলানোর খেলায় বিভ্রান্তিকর ডুপ্লিকেট বর্ণের ত্রুটি দূর করতে টু-পাস স্কোরিং অ্যালগরিদম ও সুনির্দিষ্ট টেস্ট কেস ব্যবহার করা অত্যন্ত জরুরি।</p>
+  <div class="content">
+    <p>পাঁচ অক্ষরের শব্দভিত্তিক ধাঁধার খেলার স্কোরিং ইঞ্জিন তৈরি করা আপাতদৃষ্টিতে সহজ মনে হলেও, সাধারণ একমুখী লুপ প্রায়শই বিভ্রান্তিকর ত্রুটির জন্ম দেয়। অনেক ডেভেলপার অক্ষরের অবস্থান মেলাতে গিয়ে অনুমানের প্রতিটি বর্ণ ক্রমানুসারে পরীক্ষা করেন, যার ফলে সঠিক শব্দে একটি নির্দিষ্ট বর্ণ একবার থাকা সত্ত্বেও অনুমানে দুবার থাকলে একাধিক হলুদ সংকেত ফুটে ওঠে। এই বিভ্রান্তিকর ইঙ্গিত খেলোয়াড়দের সঠিক যুক্তি গঠনে বাধা সৃষ্টি করে এবং তাদের অনাকাঙ্ক্ষিত পরাজয়ের দিকে ঠেলে দেয়। একটি ডিডাকশন খেলায় তথ্যের নির্ভুলতাই আসল ভিত্তি হওয়ায় এই সামান্য ত্রুটি খেলোয়াড়দের অভিজ্ঞতা নষ্ট করে দেয়।</p>
+    <p>এই সমস্যার সমাধানে প্রকৌশলীরা একটি চমৎকার 'টু-পাস' স্কোরিং অ্যালগরিদম ব্যবহার করেন, যা অক্ষরের সংখ্যা সঠিকভাবে গণনা করে। প্রথম ধাপে, মূল উত্তরের প্রতিটি অক্ষরের সংখ্যা তালিকাভুক্ত করা হয় এবং সরাসরি মিলে যাওয়া অক্ষরগুলোকে সবুজ চিহ্নিত করে তালিকা থেকে এদের সংখ্যা কমিয়ে দেওয়া হয়। দ্বিতীয় ধাপে, বাকি অবস্থানগুলো পর্যবেক্ষণ করে কেবল ততক্ষণই হলুদ সংকেত দেওয়া হয় যতক্ষণ ওই বর্ণের জন্য বরাদ্দ অবশিষ্ট থাকে; অন্যথায় সেগুলোকে ধূসর হিসেবে চিহ্নিত করা হয়। এই সরল প্রক্রিয়াটি নিশ্চিত করে যে, একটি অক্ষরের জন্য প্রদর্শিত মোট সবুজ ও হলুদ রঙের সংখ্যা কখনোই মূল উত্তরে থাকা অক্ষরের সংখ্যার চেয়ে বেশি হবে না।</p>
+    <p>ইউজার ইন্টারফেসের কাজ শুরু করার আগেই অতিরিক্ত অক্ষরের অনুমান এবং নির্দিষ্ট শর্তগুলো যাচাই করতে ডেভেলপারদের সুনির্দিষ্ট টেস্ট কেস তৈরি করা আবশ্যক। একটি নির্ভরযোগ্য স্কোরিং ইঞ্জিন তৈরি হয়ে গেলে তা বিভিন্ন জটিল মোড পরিচালনার ভিত্তি হিসেবে কাজ করে—যেমন 'হার্ড মোড'-এ আগের সংকেতগুলো বাধ্যতামূলকভাবে ব্যবহার করানো, নিজস্ব শব্দ শেয়ার করা এবং খেলোয়াড়দের পরিসংখ্যান সংরক্ষণ করা। সংকেতের ইতিহাস ও খেলার স্থিতির জন্য একটি নির্ভরযোগ্য উৎস বজায় রাখলে কোনো বিভ্রান্তি তৈরি হয় না এবং খেলাটি খেলোয়াড়দের কাছে পুরোপুরি ন্যায্য ও আনন্দদায়ক থাকে।</p>
+  </div>
+  <div class="cta-wrap">
+    <a class="original-btn" href="https://dev.to/infinitewardle/building-a-word-game-scorer-the-two-pass-rule-and-the-tests-that-keep-it-honest-l50" target="_blank" rel="noopener noreferrer">
+      Read More &mdash; Original Article
+    </a>
+  </div>
+  <footer>&copy; 2026 AI News &mdash; Automated AI &amp; Tech News Platform</footer>
+</div>
+</body>
+</html>
