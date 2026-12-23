@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Semantic Search in Python, Offline: and Why Hybrid Search Got It Wrong | AI News</title>
+<meta name="description" content="Semantic search finds text by what it means, so a question can match an answer that shares no words with it. In Python it&#x27;s one package and about ten lines, with no API key, no...">
+<meta name="keywords" content="semantic, search, python, offline, why, hybrid, got, wrong">
+<link rel="canonical" href="https://jassyjhon567-art.github.io/AI-News/posts/en/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.html">
+<meta property="og:title" content="Semantic Search in Python, Offline: and Why Hybrid Search Got It Wrong">
+<meta property="og:description" content="Semantic search finds text by what it means, so a question can match an answer that shares no words with it. In Python it&#x27;s one package and about ten lines, with no API key, no...">
+<meta property="og:image" content="https://jassyjhon567-art.github.io/AI-News/images/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.jpg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jassyjhon567-art.github.io/AI-News/posts/en/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Semantic Search in Python, Offline: and Why Hybrid Search Got It Wrong">
+<meta name="twitter:description" content="Semantic search finds text by what it means, so a question can match an answer that shares no words with it. In Python it&#x27;s one package and about ten lines, with no API key, no...">
+<meta name="twitter:image" content="https://jassyjhon567-art.github.io/AI-News/images/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.jpg">
+<link rel="alternate" hreflang="bn" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.html">
+<link rel="alternate" hreflang="x-default" href="https://jassyjhon567-art.github.io/AI-News/posts/en/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.html">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Semantic Search in Python, Offline: and Why Hybrid Search Got It Wrong", "description": "Semantic search finds text by what it means, so a question can match an answer that shares no words with it. In Python it's one package and about ten lines, with no API key, no...", "image": ["https://jassyjhon567-art.github.io/AI-News/images/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.jpg"], "datePublished": "2026-12-23T22:41:11Z", "dateModified": "2026-12-23T22:41:11Z", "inLanguage": "en", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jassyjhon567-art.github.io/AI-News/posts/en/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.html"}, "author": {"@type": "Organization", "name": "AI News"}, "publisher": {"@type": "Organization", "name": "AI News", "logo": {"@type": "ImageObject", "url": "https://jassyjhon567-art.github.io/AI-News/images/logo.png"}}}
+</script>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --card: #131722;
+    --accent: #6c5ce7;
+    --accent-glow: #a29bfe;
+    --text: #e6e6f0;
+    --muted: #9aa0b4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .wrap { padding: 2.5rem; }
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  .nav a {
+    color: var(--accent-glow);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .lang-badge {
+    background: var(--card);
+    border: 1px solid #262b3d;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+  .content p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+    color: var(--text);
+  }
+  .summary {
+    font-style: italic;
+    color: var(--muted);
+    border-left: 3px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .cta-wrap {
+    text-align: center;
+    margin: 3rem 0 1.5rem;
+  }
+  .original-btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent-glow));
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    box-shadow: 0 0 20px rgba(108, 92, 231, 0.6), 0 0 40px rgba(108, 92, 231, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .original-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 28px rgba(108, 92, 231, 0.85), 0 0 55px rgba(108, 92, 231, 0.45);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="../../index.html">&larr; AI News</a>
+    <a class="lang-badge" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.html">বাংলা</a>
+  </div>
+  <h1>Semantic Search in Python, Offline: and Why Hybrid Search Got It Wrong</h1>
+  <div class="meta">dev.to &middot; Wed, 23 Dec 2026 22:35:18 +0000</div>
+  <img class="hero-img" src="../../images/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong.jpg" alt="Semantic Search in Python, Offline: and Why Hybrid Search Got It Wrong" referrerpolicy="no-referrer"
+       onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1200&h=675&fit=crop';">
+  <p class="summary">Semantic search finds text by what it means, so a question can match an answer that shares no words with it. In Python it's one package and about ten lines, with no API key, no...</p>
+  <div class="content">
+    <p>Semantic search finds text by what it means, so a question can match an answer that shares no words with it. In Python it's one package and about ten lines, with no API key, no PyTorch and no server: pip install kjarni Four small files to search: mkdir -p docs echo "Iceland is a Nordic island country in the North Atlantic, with a population of about 390,000. Around two thirds of the population is in the capital region around Reykjavik." &gt; docs/iceland.txt echo "Norway is a Nordic country on the Scandinavian peninsula. Oslo is the capital and the most populous city in the country." &gt; docs/norway.txt echo "The Icelandic krona is the currency of Iceland. Coins and banknotes are issued by the Central Bank of Iceland." &gt; docs/currency.txt echo "Python is a high-level programming language known for its readable syntax and large standard library." &gt; docs/python.txt Save this as search.py and run it: from kjarni import Indexer , Searcher , SearchMode Indexer ( model = "minilm-l6-v2" ) . create ( "my_index" , [ "docs/" ] , force = True ) searcher = Searcher ( model = "minilm-l6-v2" ) for hit in searcher . search ( "my_index" , "Where do most Icelanders live?" , mode = SearchMode . SEMANTIC , top_k = 3 ) : print ( f "{hit.score:.4f} {hit.text[:60]}" ) 0.6848 Iceland is a Nordic island country in the North Atlantic, wi 0.4412 The Icelandic krona is the currency of Iceland. Coins and ba 0.3982 Norway is a Nordic country on the Scandinavian peninsula. Os The first run downloads all-MiniLM-L6-v2 (90 MB) and keeps it, after that it's offline. Point create at your own folder to search your own files. The index is files on disk, BM25 for words and vectors for meaning, so there's no vector database to run. Same query, three modes KEYWORD 1.2155 norway.txt SEMANTIC 0.6848 iceland.txt 0.4412 currency.txt 0.3982 norway.txt HYBRID 0.0323 norway.txt 0.0164 iceland.txt 0.0161 currency.txt Semantic gets it right. Hybrid, the usual default, puts Norway first. The only word BM25 matched was "most", from "the most populous city in the country". "Icelanders" never matches "Iceland" because the tokenizer doesn't stem one to the other. Drop "most" from the query and keyword search returns nothing at all. BM25 is doing its job, on a word that means nothing for this question. Hybrid fuses the two rankings with reciprocal rank fusion, and that doesn't know which match was noise. It sees a document ranked first by one side and promotes it. One junk keyword match is enough to beat the document that actually answers the question. Hybrid is usually better than either half. It also inherits the failure modes of both, so it's worth looking at what it returns on your own queries before trusting it. The fix: a cross-encoder on the top few A cross-encoder reads the query and the document together instead of comparing two vectors computed separately, so it can tell that a document about Norway doesn't answer a question about Iceland: s = Searcher ( model = "minilm-l6-v2" , rerank_model = "minilm-l6-v2-cross-encoder" ) hits = s . search ( "my_index" , "Where do most Icelanders live?" , mode = SearchMode . HYBRID , top_k = 3 , rerank = True ) 4.8958 iceland.txt -7.0531 currency.txt -8.3266 norway.txt Right answer first, by a lot. Those are raw logits, the same numbers the cross-encoder gives under PyTorch, so negative is normal and only the order matters. It costs a second model pass per candidate, which is why it runs on the top few and not the whole index. Results you didn't index yourself The reranker works on any list of strings, so it also sorts results from somewhere else: what a web search API returns, or rows from a database's full-text search. Fetch more than you need and let it put the ones that answer the question first: from kjarni import Reranker results = [ { "title" : "Iceland travel guide" , "snippet" : "Plan a trip to Iceland: the Golden Circle, the south coast and Reykjavik's best cafes." } , { "title" : "Reykjavik" , "snippet" : "Reykjavik is the capital and largest city of Iceland, on the southwest coast." } , { "title" : "Capitals of Europe quiz" , "snippet" : "Test yourself on the capital cities of every European country." } , ] r = Reranker ( "minilm-l6-v2-cross-encoder" , quiet = True ) texts = [ f "{x['title']}. {x['snippet']}" for x in results ] for hit in r . rerank_top_k ( "What is the capital of Iceland?" , texts , 2 ) : print ( f "{hit.score:8.3f} {results[hit.index]['title']}" ) 7.777 Reykjavik -2.722 Iceland travel guide All three mention Iceland or capitals, so a keyword search would return them all. Only one answers the question. The full write-up, with chunking options, progress callbacks and what to check when results look wrong, is on kjarni.ai . The code is on GitHub .</p>
+    <p>The report highlights key developments related to "Semantic Search in Python, Offline: and Why Hybrid Search Got It Wrong", offering context for readers who want to understand the broader implications of this story as it continues to unfold.</p>
+    <p>Readers interested in the full details, including direct quotes and additional context, are encouraged to consult the original source linked at the end of this article.</p>
+  </div>
+  <div class="cta-wrap">
+    <a class="original-btn" href="https://dev.to/olafur_aron/semantic-search-in-python-offline-and-why-hybrid-search-got-it-wrong-3cn3" target="_blank" rel="noopener noreferrer">
+      Read More &mdash; Original Article
+    </a>
+  </div>
+  <footer>&copy; 2026 AI News &mdash; Automated AI &amp; Tech News Platform</footer>
+</div>
+</body>
+</html>
