@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Next Website Shouldn't Need a New Scraper | AI News</title>
+<meta name="description" content="Every new website usually means one more scraper to write and keep alive. This post shows, in real code, how that turns into one more map and zero lines of code changed. One...">
+<meta name="keywords" content="your, next, website, shouldn't, need, scraper">
+<link rel="canonical" href="https://jassyjhon567-art.github.io/AI-News/posts/en/your-next-website-shouldnt-need-a-new-scraper.html">
+<meta property="og:title" content="Your Next Website Shouldn&#x27;t Need a New Scraper">
+<meta property="og:description" content="Every new website usually means one more scraper to write and keep alive. This post shows, in real code, how that turns into one more map and zero lines of code changed. One...">
+<meta property="og:image" content="https://jassyjhon567-art.github.io/AI-News/images/your-next-website-shouldnt-need-a-new-scraper.jpg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jassyjhon567-art.github.io/AI-News/posts/en/your-next-website-shouldnt-need-a-new-scraper.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Your Next Website Shouldn&#x27;t Need a New Scraper">
+<meta name="twitter:description" content="Every new website usually means one more scraper to write and keep alive. This post shows, in real code, how that turns into one more map and zero lines of code changed. One...">
+<meta name="twitter:image" content="https://jassyjhon567-art.github.io/AI-News/images/your-next-website-shouldnt-need-a-new-scraper.jpg">
+<link rel="alternate" hreflang="bn" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/your-next-website-shouldnt-need-a-new-scraper.html">
+<link rel="alternate" hreflang="x-default" href="https://jassyjhon567-art.github.io/AI-News/posts/en/your-next-website-shouldnt-need-a-new-scraper.html">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Your Next Website Shouldn't Need a New Scraper", "description": "Every new website usually means one more scraper to write and keep alive. This post shows, in real code, how that turns into one more map and zero lines of code changed. One...", "image": ["https://jassyjhon567-art.github.io/AI-News/images/your-next-website-shouldnt-need-a-new-scraper.jpg"], "datePublished": "2026-12-23T05:00:12Z", "dateModified": "2026-12-23T05:00:12Z", "inLanguage": "en", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jassyjhon567-art.github.io/AI-News/posts/en/your-next-website-shouldnt-need-a-new-scraper.html"}, "author": {"@type": "Organization", "name": "AI News"}, "publisher": {"@type": "Organization", "name": "AI News", "logo": {"@type": "ImageObject", "url": "https://jassyjhon567-art.github.io/AI-News/images/logo.png"}}}
+</script>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --card: #131722;
+    --accent: #6c5ce7;
+    --accent-glow: #a29bfe;
+    --text: #e6e6f0;
+    --muted: #9aa0b4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .wrap { padding: 2.5rem; }
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  .nav a {
+    color: var(--accent-glow);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .lang-badge {
+    background: var(--card);
+    border: 1px solid #262b3d;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+  .content p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+    color: var(--text);
+  }
+  .summary {
+    font-style: italic;
+    color: var(--muted);
+    border-left: 3px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .cta-wrap {
+    text-align: center;
+    margin: 3rem 0 1.5rem;
+  }
+  .original-btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent-glow));
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    box-shadow: 0 0 20px rgba(108, 92, 231, 0.6), 0 0 40px rgba(108, 92, 231, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .original-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 28px rgba(108, 92, 231, 0.85), 0 0 55px rgba(108, 92, 231, 0.45);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="../../index.html">&larr; AI News</a>
+    <a class="lang-badge" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/your-next-website-shouldnt-need-a-new-scraper.html">বাংলা</a>
+  </div>
+  <h1>Your Next Website Shouldn't Need a New Scraper</h1>
+  <div class="meta">dev.to &middot; Wed, 23 Dec 2026 04:54:44 +0000</div>
+  <img class="hero-img" src="../../images/your-next-website-shouldnt-need-a-new-scraper.jpg" alt="Your Next Website Shouldn't Need a New Scraper" referrerpolicy="no-referrer"
+       onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1200&h=675&fit=crop';">
+  <p class="summary">Every new website usually means one more scraper to write and keep alive. This post shows, in real code, how that turns into one more map and zero lines of code changed. One...</p>
+  <div class="content">
+    <p>Every new website usually means one more scraper to write and keep alive. This post shows, in real code, how that turns into one more map and zero lines of code changed. One Scraper per Site Say you collect public notices from government websites. Here are two of them: the Korea Fair Trade Commission's notice board and the notice board of a district office in Busan. Written the usual way, each one gets its own parser: def parse_ftc ( html ) : soup = BeautifulSoup ( html , "html.parser" ) for row in soup . select ( "div.p-wrap.bbs tbody.text-center &gt; tr" ) : yield { "title" : row . select_one ( "span" ) . get_text ( strip = True ) , "date" : row . select_one ( "td:nth-child(4)" ) . get_text ( strip = True ) , "link" : urljoin ( FTC_URL , row . select_one ( "td.p-subject &gt; a" ) [ "href" ] ) , } def parse_busan_bukgu ( html ) : soup = BeautifulSoup ( html , "html.parser" ) for row in soup . select ( "div.conts tbody &gt; tr" ) : yield { "title" : row . select_one ( "a" ) . get_text ( strip = True ) , "date" : row . select_one ( "td:nth-child(4)" ) . get_text ( strip = True ) , "link" : urljoin ( BUKGU_URL , row . select_one ( "a" ) [ "href" ] ) , } Two notice boards, two functions. They do the same job and look almost the same, yet neither works on the other site. Someone had to open each page, dig the selectors out of its HTML, write the function, and check the output. Now make it three hundred boards. That is three hundred functions, plus a table that says which function goes with which URL. Writing them is the easy part. Each site changes on its own schedule, and when one does, its function either crashes on a missing element or quietly returns nothing. With three hundred of them, finding which one broke, and why, becomes the job. The code grows with every site you add, and so does the work of keeping it alive. These days you probably wouldn't write them by hand. You can have a language model pull the data straight from each page on every run. It works, but every run is a model call, the answers can drift between runs, and checking three hundred of them is still on you. Or you can have a model write the parsers. That makes writing them cheap, but writing was already the easy part: you would still own three hundred parsers, each with its own field names unless you keep them in line, each breaking the same quiet way. Olssigo uses a model too, but for a different job. It doesn't write a parser per site. It labels each page into one shared grammar, so every map has the same shape and the same field names. It only labels what is already on the page, so it can't invent a value, and the same page always gives the same map. And each map remembers what its page looked like, so a break can be noticed and repaired. In the first post of this series , we said that a thousand pages should mean a thousand maps and still just one piece of code reading them. This post is that code. If you haven't read the earlier posts, here is all you need first. Olssigo splits the work into three steps, in this order: First, you scan the page once in the Chrome extension . This comes before any code: the SDK can only read pages that already have a map. Olssigo's model finds the page's lists, records, and fields, and saves where they are as a map —in practice, a selectors file. It reads the page as the browser draws it, which is why the scan happens in a browser. Your code fetches the page , however it already does. The SDK reads the page with its map and hands you rows. The SDK is an open-source Python library that runs inside your code. The code in step 3 stays the same no matter how many sites you add. What grows is one map per page. The Same Two Boards, One Shape Here are rows the SDK read from those same two boards, with the same code and the same rules: { "list_key" : "a0f26cdea079.list_0" , "_list" : 1 , "identifier" : "2667" , "title" : "과징금 및 가산금 납입고지서 공시송달 공고" , "category" : "업무지원팀" , "date" : "2026-12-14" , "number" : "795" , "link" : "https://www.ftc.go.kr/www/selectBbsNttView.do?pageUnit=10&pageIndex=1&searchCnd=all&key=14&bordCd=4&nttSn=48349" } { "list_key" : "b7170ead4332.list_0" , "_list" : 1 , "identifier" : "5760" , "title" : "2026년 12월(2기분) 자동차세 납부 안내" , "category" : "세무2과" , "date" : "26.12.11" , "number" : "358" , "link" : "https://www.bsbukgu.go.kr/board/view.bsbukgu?boardId=BBS_0000023&menuCd=DOM_000000105001001000&paging=ok&startPage=1&dataSid=1110154" } The field names match. Both rows come out as title , category , date , and link . Those names came from the model when each page was scanned, out of one shared list of names, so the same kind of field gets the same name on every site. list_key tells you which list a row came from, and _list tells you which box of that list it sat in. On these two boards, identifier holds the post number and number holds the view count. The values are exactly what the pages say. One date reads 2026-12-14 ; the other reads 26.12.11 . Olssigo tells you the spot is a date, but it doesn't reformat it. The titles stay in Korean, untranslated. Making sense of them is up to whoever receives the rows—a person or an AI. The Whole Program Before you run it, you need three things: the maps, scanned in the extension and put into one group; an API key from the web console; and the SDK, pip install olssigo (Python 3.10 or later). Making a map uses credits. Reading pages with the SDK doesn't, however often you run it. This replaces both parse functions above, and every one you would have written after them: import requests from olssigo import Olssigo , Rules olssigo = Olssigo ( api_key = "olg_..." ) pages = olssigo . group ( "grp_..." , rules = Rules ( core = ( "title" , "date" ) ) ) for page in pages : reading = page . read ( requests . get ( page . url , timeout = 30 ) ) save ( reading . rows ( ) ) if reading . verdict != "ok" : print ( page . name or page . id , reading . verdict , [ p . text for p in reading . problems ] ) Four pieces, each with one job: Olssigo(...) is the connection. It holds your key and decides where downloaded maps are kept. Rules(...) says how the group is read: one set of rules for the whole group, not settings per site. Here, it only says that the title and date are the fields that matter. olssigo.group(...) loads the group's pages and their maps. It downloads them once, then asks only for what changed. page.read(...) reads a fetched page with its map and returns the result. There are no site names in this code, no selectors, and no table of which parser goes with which URL. Whether the group holds two pages or three hundred, the code is the same. Fetching stays your code's job. The example uses requests , but you can hand over whatever you already use: reading = page . read ( response ) # a requests, httpx or Scrapy response reading = page . read ( tab ) # a Playwright page or a Selenium driver: the page as the browser drew it reading = page . read ( html , url = url , status = 200 ) Where the Selectors Went How can one loop read sites that look nothing alike? The selectors from the two parse functions didn't disappear. They moved into the maps. Here is the list section of each board's map, trimmed down: { "list_selector" : "div.p-wrap.bbs" , "record_selector" : "tbody.text-center &gt; tr" , "fields" : [ { "key" : "identifier" , "selector" : "td:nth-child(1)" , "type" : "TEXT" } , { "key" : "title" , "selector" : "span" , "type" : "TEXT" } , { "key" : "category" , "selector" : "td:nth-child(3)" , "type" : "TEXT" } , { "key" : "date" , "selector" : "td:nth-child(4)" , "type" : "DATE" } , { "key" : "number" , "selector" : "td.web-only" , "type" : "NUMBER" } , { "key" : "link" , "selector" : "td.p-subject &gt; a" , "type" : "URL" } ] } { "list_selector" : "div.conts" , "record_selector" : "tbody &gt; tr" , "fields" : [ { "key" : "identifier" , "selector" : "td.m-none:nth-child(1)" , "type" : "TEXT" } , { "key" : "title" , "selector" : "a" , "type" : "TEXT" } , { "key" : "category" , "selector" : "td:nth-child(3)" , "type" : "TEXT" } , { "key" : "date" , "selector" : "td:nth-child(4)" , "type" : "DATE" } , { "key" : "number" , "selector" : "td.m-none:nth-child(5)" , "type" : "NUMBER" } , { "key" : "link" , "selector" : "a" , "type" : "URL" } ] } The selectors still differ from site to site. The title sits in a span on one board and in an a on the other. What no longer differs is the shape around them: every map, from any page, uses the same grammar. A list has a record selector; a record has fields; each field has a selector and a type. That is why one program can read every map. The site-specific part is data now, not code. A full map also carries hints for fetching the page and the baselines used to tell when it has gone stale. Adding the 301st Page To add one more page: Open it in the extension and scan it. Put it in the same group. Run the program again. Here is what changes in your code: $ git diff $ Nothing. If the program is already running, pages.refresh() picks up the new page, so you don't even need to restart it. The two rows above came from a collector built just like this loop. Adding notice boards to it never took a code change. Adding sites is only half the job, though. When a Site Changes This is the part that decides whether three hundred sites are workable at all. Remember the two ways a parser fails: it crashes on a missing element, or it keeps running and quietly returns less. The second is worse, because nothing tells you; you find out days later, from an empty column. A parser a model wrote for you fails the same two ways. Each map remembers what its page looked like when it was scanned: how many records each list had, and how full each field was. Every page.read() compares what it finds with that, and gives you a one-word verdict for the page and for each list on it: reading.verdict What it tells you What to do ok The map fits Use the data degraded The map still reads, but something moved: a field went empty, the record count changed a lot, the pager disappeared, or a list no rebuild could fix is missing Use the data, and keep an eye on it stale The map no longer fits the page Fix the map (below) needs_browser The fetched HTML has no records; the page is drawn by scripts Fetch it with a browser blocked The site turned you away: an error status, a bot check, a sign-in wall Change how you fetch, or wait gone · unavailable · moved The page was removed, is down for now, or redirected elsewhere Check the address, or try later The verdict separates two questions that a crashed parser mixes up: did the page change, or did the site turn you away? A stale page needs a new map. A blocked page needs nothing from Olssigo; it needs a different way in. Each verdict comes with the problems behind it, in plain words. On a bad morning, the loop from earlier prints lines like these: county-notices degraded ['records 20 -&gt; 6'] ministry-notices degraded ['field title miss 1.00'] city-hall-notices stale ['no records matched'] district-notices blocked ['http 403'] Only the fields you named as core in your rules count toward the verdict, so a view count that is often blank won't flag a page. And because each list gets its own verdict, reading.rows() still returns the rows from the lists that read. One broken box doesn't cost you the rest of the page. Fixing It Means Fixing a Map When a page goes stale , nothing in your code changes. Either rescan the page in the extension—one click, and the SDK picks up the new map on its next refresh—or let the SDK rebuild the map itself, from a browser your code already drives: from olssigo import Adopt , RebuildRules , Rules rules = Rules ( core = ( "title" , "date" ) , rebuild = RebuildRules ( adopt = Adopt . IF_CORE_KEPT ) ) for page in olssigo . group ( "grp_..." , rules = rules ) : tab . goto ( page . url ) reading = page . read ( tab ) save ( reading . rows ( ) ) if reading . should_rebuild : result = reading . rebuild ( tab . evaluate ( page . capture_script ( ) ) ) elif reading . needs_rescan : print ( "scan again:" , page . url ) A rebuild sends the same page information a scan sends, fixes only the lists that broke, and leaves the ones that still read alone. The rebuilt map is checked against the page before it is used, and IF_CORE_KEPT keeps it only if every field you marked as core is still there. A "fix" that would quietly drop your title or date is turned down. Rebuilds are off until you turn them on in your rules and in the web console, run at most once a day per page, and use credits like a scan. Some lists can't be fixed, usually because the site took them away or replaced them with something new. While such a list is missing, the page reads degraded instead of ok , the other lists keep giving you their rows, and reading.needs_rescan asks for a person: rescan the page in the extension. If another list now stands in the same place on the page, the rebuild adds that one to the map too, so its rows start coming in right away. It arrives under a new list_key , and unit.replaces names the old one. The SDK matched the two by position alone, so whether they are the same list is your call, and the rescan is where you make it. So the work of three hundred sites changes shape. You no longer hunt for which parser broke and why: the SDK tells you which page, which list, and what it saw, and the fix is a map, not a code change. The full list of verdicts, problems, and rebuild rules is in the SDK's guide on GitHub . What Stays on Your Side The SDK doesn't fetch pages, schedule runs, or store data. Those stay with your code, done the way you already do them. page.read() never calls our server and never visits the site; it only reads what you give it. The only thing the SDK exchanges with Olssigo's servers is maps, and the rows you extract never come back to us. Why we drew that line is in Why We Sell Structure, Not Data . That claim is only worth believing if you can check it, which is why the whole SDK is open source on GitHub under the Apache 2.0 license. The repository mirrors each release; we don't take issues or pull requests there, so questions and problem reports go to support@olssigo.com . Where It Falls Short It's an alpha. The result format may change before 1.0. It reads lists only. Tables, long-form text, search bars, and menus aren't read yet. The first map takes a person. Each page needs one click in the extension. Maps can be wrong. A map can miss records or give a field the wrong name. How often is in our benchmark post . You need to know the URLs. The SDK doesn't go looking for pages. It's Python only, for now. Closing The two parse functions at the top of this post would have become three hundred, each breaking in its own way. With the SDK, they become three hundred maps and one loop. When a site changes, you hear which page and why, and you fix a map, not code. And on the day you add the 301st page, you change zero lines of code. pip install olssigo · GitHub olssigo.com · support@olssigo.com</p>
+    <p>The report highlights key developments related to "Your Next Website Shouldn't Need a New Scraper", offering context for readers who want to understand the broader implications of this story as it continues to unfold.</p>
+    <p>Readers interested in the full details, including direct quotes and additional context, are encouraged to consult the original source linked at the end of this article.</p>
+  </div>
+  <div class="cta-wrap">
+    <a class="original-btn" href="https://dev.to/olssigo/your-next-website-shouldnt-need-a-new-scraper-1fmk" target="_blank" rel="noopener noreferrer">
+      Read More &mdash; Original Article
+    </a>
+  </div>
+  <footer>&copy; 2026 AI News &mdash; Automated AI &amp; Tech News Platform</footer>
+</div>
+</body>
+</html>
