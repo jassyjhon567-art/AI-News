@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calibrating a Forecast: Brier Scores Explained With Tiny Examples | AI News</title>
+<meta name="description" content="Saying &quot;I am 70% sure&quot; is easy. Knowing whether your 70% forecasts actually happen about 70% of the time is harder, and that is exactly what a Brier score helps you measure. The...">
+<meta name="keywords" content="calibrating, forecast, brier, scores, explained, tiny, examples">
+<link rel="canonical" href="https://jassyjhon567-art.github.io/AI-News/posts/en/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.html">
+<meta property="og:title" content="Calibrating a Forecast: Brier Scores Explained With Tiny Examples">
+<meta property="og:description" content="Saying &quot;I am 70% sure&quot; is easy. Knowing whether your 70% forecasts actually happen about 70% of the time is harder, and that is exactly what a Brier score helps you measure. The...">
+<meta property="og:image" content="https://jassyjhon567-art.github.io/AI-News/images/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.jpg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jassyjhon567-art.github.io/AI-News/posts/en/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calibrating a Forecast: Brier Scores Explained With Tiny Examples">
+<meta name="twitter:description" content="Saying &quot;I am 70% sure&quot; is easy. Knowing whether your 70% forecasts actually happen about 70% of the time is harder, and that is exactly what a Brier score helps you measure. The...">
+<meta name="twitter:image" content="https://jassyjhon567-art.github.io/AI-News/images/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.jpg">
+<link rel="alternate" hreflang="bn" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.html">
+<link rel="alternate" hreflang="x-default" href="https://jassyjhon567-art.github.io/AI-News/posts/en/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.html">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Calibrating a Forecast: Brier Scores Explained With Tiny Examples", "description": "Saying \"I am 70% sure\" is easy. Knowing whether your 70% forecasts actually happen about 70% of the time is harder, and that is exactly what a Brier score helps you measure. The...", "image": ["https://jassyjhon567-art.github.io/AI-News/images/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.jpg"], "datePublished": "2026-12-24T13:26:43Z", "dateModified": "2026-12-24T13:26:43Z", "inLanguage": "en", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jassyjhon567-art.github.io/AI-News/posts/en/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.html"}, "author": {"@type": "Organization", "name": "AI News"}, "publisher": {"@type": "Organization", "name": "AI News", "logo": {"@type": "ImageObject", "url": "https://jassyjhon567-art.github.io/AI-News/images/logo.png"}}}
+</script>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --card: #131722;
+    --accent: #6c5ce7;
+    --accent-glow: #a29bfe;
+    --text: #e6e6f0;
+    --muted: #9aa0b4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .wrap { padding: 2.5rem; }
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  .nav a {
+    color: var(--accent-glow);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .lang-badge {
+    background: var(--card);
+    border: 1px solid #262b3d;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+  .content p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+    color: var(--text);
+  }
+  .summary {
+    font-style: italic;
+    color: var(--muted);
+    border-left: 3px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .cta-wrap {
+    text-align: center;
+    margin: 3rem 0 1.5rem;
+  }
+  .original-btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent-glow));
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    box-shadow: 0 0 20px rgba(108, 92, 231, 0.6), 0 0 40px rgba(108, 92, 231, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .original-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 28px rgba(108, 92, 231, 0.85), 0 0 55px rgba(108, 92, 231, 0.45);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="../../index.html">&larr; AI News</a>
+    <a class="lang-badge" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.html">বাংলা</a>
+  </div>
+  <h1>Calibrating a Forecast: Brier Scores Explained With Tiny Examples</h1>
+  <div class="meta">dev.to &middot; Thu, 24 Dec 2026 13:12:47 +0000</div>
+  <img class="hero-img" src="../../images/calibrating-a-forecast-brier-scores-explained-with-tiny-examples.jpg" alt="Calibrating a Forecast: Brier Scores Explained With Tiny Examples" referrerpolicy="no-referrer"
+       onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&h=675&fit=crop';">
+  <p class="summary">Saying "I am 70% sure" is easy. Knowing whether your 70% forecasts actually happen about 70% of the time is harder, and that is exactly what a Brier score helps you measure. The...</p>
+  <div class="content">
+    <p>Saying "I am 70% sure" is easy. Knowing whether your 70% forecasts actually happen about 70% of the time is harder, and that is exactly what a Brier score helps you measure. The basic idea For a yes/no event, write your forecast as a probability between 0 and 1. After the outcome, code the result as 1 if it happened and 0 if it did not. The Brier score for one forecast is: (forecast - outcome)^2 Lower is better. A perfect confident forecast scores 0. A confident forecast that is completely wrong scores 1. Tiny worked examples You forecast a 70% chance of rain, so your forecast is 0.70. If it rains, outcome is 1: (0.70 - 1)^2 = 0.09 If it does not rain, outcome is 0: (0.70 - 0)^2 = 0.49 Notice the asymmetry. Being fairly confident and wrong hurts much more than being fairly confident and right helps. That is intentional: the score rewards honest uncertainty. Compare a few forecasts for an event that happens: 50% forecast: (0.50 - 1)^2 = 0.25 70% forecast: 0.09 90% forecast: 0.01 10% forecast: 0.81 If you always say 50%, you will always score 0.25. Beating that baseline over many forecasts means your probabilities carry real information. Calibration vs sharpness Calibration asks: when you say 70%, does it happen about 70% of the time? If your 70% forecasts happen only 40% of the time, you are overconfident at that level, even if you often pick the right side. Sharpness is different. A forecaster who says 51% or 49% can be well calibrated but not very useful, because the forecasts barely separate likely from unlikely events. A sharper forecaster moves further from 50% when the evidence justifies it. Good forecasting needs both: move away from 50% when you have signal, but do not move further than your track record supports. Prediction apps make this tension visible, because a price near 70 usually implies the crowd is treating an event as roughly 70% likely; I have written about checking those implied probabilities against apps such as this Probo app download guide when comparing forecast prices across platforms. The point is not the app itself, it is asking whether the number matches the evidence. Track your own forecasts in a spreadsheet You do not need special software. Make columns for date, question, forecast, outcome, and Brier score. Date Question Forecast Outcome Brier Dec 24 Will it rain tomorrow? 0.70 1 0.09 Dec 24 Will the meeting run long? 0.60 0 0.36 In most spreadsheets the Brier column is =(C2-D2)^2 . Average that column after 30 or more resolved forecasts. Then group forecasts into buckets, such as 0.50-0.59, 0.60-0.69, and 0.70-0.79, and compare the average forecast in each bucket with how often the event happened. A few habits help: Write the forecast before you know the outcome. Use resolvable questions with a clear yes or no. Do not edit old forecasts after the fact. Review buckets, not single painful misses. One forecast tells you almost nothing. Fifty forecasts start to show whether your confidence means what you think it means.</p>
+    <p>The report highlights key developments related to "Calibrating a Forecast: Brier Scores Explained With Tiny Examples", offering context for readers who want to understand the broader implications of this story as it continues to unfold.</p>
+    <p>Readers interested in the full details, including direct quotes and additional context, are encouraged to consult the original source linked at the end of this article.</p>
+  </div>
+  <div class="cta-wrap">
+    <a class="original-btn" href="https://dev.to/jessemhoffer/calibrating-a-forecast-brier-scores-explained-with-tiny-examples-k5c" target="_blank" rel="noopener noreferrer">
+      Read More &mdash; Original Article
+    </a>
+  </div>
+  <footer>&copy; 2026 AI News &mdash; Automated AI &amp; Tech News Platform</footer>
+</div>
+</body>
+</html>
