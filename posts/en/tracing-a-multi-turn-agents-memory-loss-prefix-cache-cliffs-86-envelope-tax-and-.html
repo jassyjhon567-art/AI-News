@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tracing a Multi-Turn Agent's Memory Loss: Prefix Cache Cliffs, 86% Envelope Tax, and Silent Ledger Drops with Sentry | AI News</title>
+<meta name="description" content="This is a submission for the Sentry Agent Tracing Challenge What I Built Long-running personal AI agents rarely fail with a dramatic HTTP 500. They fail quietly across multi-turn...">
+<meta name="keywords" content="tracing, multi, turn, agent's, memory, loss, prefix, cache, cliffs, envelope, tax, silent">
+<link rel="canonical" href="https://jassyjhon567-art.github.io/AI-News/posts/en/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.html">
+<meta property="og:title" content="Tracing a Multi-Turn Agent&#x27;s Memory Loss: Prefix Cache Cliffs, 86% Envelope Tax, and Silent Ledger Drops with Sentry">
+<meta property="og:description" content="This is a submission for the Sentry Agent Tracing Challenge What I Built Long-running personal AI agents rarely fail with a dramatic HTTP 500. They fail quietly across multi-turn...">
+<meta property="og:image" content="https://jassyjhon567-art.github.io/AI-News/images/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.jpg">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jassyjhon567-art.github.io/AI-News/posts/en/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.html">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tracing a Multi-Turn Agent&#x27;s Memory Loss: Prefix Cache Cliffs, 86% Envelope Tax, and Silent Ledger Drops with Sentry">
+<meta name="twitter:description" content="This is a submission for the Sentry Agent Tracing Challenge What I Built Long-running personal AI agents rarely fail with a dramatic HTTP 500. They fail quietly across multi-turn...">
+<meta name="twitter:image" content="https://jassyjhon567-art.github.io/AI-News/images/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.jpg">
+<link rel="alternate" hreflang="bn" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.html">
+<link rel="alternate" hreflang="x-default" href="https://jassyjhon567-art.github.io/AI-News/posts/en/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.html">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Tracing a Multi-Turn Agent's Memory Loss: Prefix Cache Cliffs, 86% Envelope Tax, and Silent Ledger Drops with Sentry", "description": "This is a submission for the Sentry Agent Tracing Challenge What I Built Long-running personal AI agents rarely fail with a dramatic HTTP 500. They fail quietly across multi-turn...", "image": ["https://jassyjhon567-art.github.io/AI-News/images/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.jpg"], "datePublished": "2026-12-26T12:35:01Z", "dateModified": "2026-12-26T12:35:01Z", "inLanguage": "en", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://jassyjhon567-art.github.io/AI-News/posts/en/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.html"}, "author": {"@type": "Organization", "name": "AI News"}, "publisher": {"@type": "Organization", "name": "AI News", "logo": {"@type": "ImageObject", "url": "https://jassyjhon567-art.github.io/AI-News/images/logo.png"}}}
+</script>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --card: #131722;
+    --accent: #6c5ce7;
+    --accent-glow: #a29bfe;
+    --text: #e6e6f0;
+    --muted: #9aa0b4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  @media (min-width: 768px) {
+    .wrap { padding: 2.5rem; }
+  }
+  .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+  }
+  .nav a {
+    color: var(--accent-glow);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .lang-badge {
+    background: var(--card);
+    border: 1px solid #262b3d;
+    border-radius: 999px;
+    padding: 0.3rem 0.9rem;
+    font-size: 0.8rem;
+    color: var(--muted);
+  }
+  h1 {
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+  .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 14px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+  }
+  .content p {
+    margin-bottom: 1.2rem;
+    font-size: 1.05rem;
+    color: var(--text);
+  }
+  .summary {
+    font-style: italic;
+    color: var(--muted);
+    border-left: 3px solid var(--accent);
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  .cta-wrap {
+    text-align: center;
+    margin: 3rem 0 1.5rem;
+  }
+  .original-btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background: linear-gradient(135deg, var(--accent), var(--accent-glow));
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    box-shadow: 0 0 20px rgba(108, 92, 231, 0.6), 0 0 40px rgba(108, 92, 231, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .original-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 28px rgba(108, 92, 231, 0.85), 0 0 55px rgba(108, 92, 231, 0.45);
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+    margin-top: 2rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="nav">
+    <a href="../../index.html">&larr; AI News</a>
+    <a class="lang-badge" href="https://jassyjhon567-art.github.io/AI-News/posts/bn/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.html">বাংলা</a>
+  </div>
+  <h1>Tracing a Multi-Turn Agent's Memory Loss: Prefix Cache Cliffs, 86% Envelope Tax, and Silent Ledger Drops with Sentry</h1>
+  <div class="meta">dev.to &middot; Sat, 26 Dec 2026 12:30:34 +0000</div>
+  <img class="hero-img" src="../../images/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-.jpg" alt="Tracing a Multi-Turn Agent's Memory Loss: Prefix Cache Cliffs, 86% Envelope Tax, and Silent Ledger Drops with Sentry" referrerpolicy="no-referrer"
+       onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1495020689067-958852a7765e?w=1200&h=675&fit=crop';">
+  <p class="summary">This is a submission for the Sentry Agent Tracing Challenge What I Built Long-running personal AI agents rarely fail with a dramatic HTTP 500. They fail quietly across multi-turn...</p>
+  <div class="content">
+    <p>This is a submission for the Sentry Agent Tracing Challenge What I Built Long-running personal AI agents rarely fail with a dramatic HTTP 500. They fail quietly across multi-turn restarts: responses get slower, input token bills spike, tool calls retry in blind loops, and two turns later the agent forgets an architectural rule you gave it ten minutes ago—while every wrapper script still exits 0 . While running two open-source personal multi-machine systems— Hebi8/hebi8-Orbit (a multi-machine agent orchestrator, Apache-2.0) and Hebi8/hebi8-spine (an authority-checked long-term memory ledger, Apache-2.0)—we noticed our primary coordinator session burning millions of tokens and inverting routing priorities after daemon restarts. Read-only telemetry across 25,715 archived sessions and a 50-turn, 5.2-day continuous session exposed two compounding continuity failures hiding behind green outer statuses: Orbit runtime continuity tax : Rotating randomized orbit&lt;8-hex&gt; MCP server names in the system prompt header on every session resume invalidated the prompt prefix KV-cache ( cache_read collapsing from 347,765 straight to 0 ), broke stale tool/schema references left in history, wrapped human prompts inside an 86.0% cross-task XML envelope, and head-truncated handover context via a 700-unit verbatim cap. Spine memory write & recall blindness : Undocumented per-field character limits short-circuited one field per retry; calls that finally passed returned a false-positive queued receipt before an async Stage-0 authority check silently rejected them ( 0 persisted notes); and post-restart recalls tripped over stale launcher PIDs (masked as exit 0 by the outer shell) before strict all-token AND search returned 0 hits . To isolate, trace, and verify the fixes cleanly—with zero private conversation data —I built agent-continuity-trace : Minimal Python 3.12 + sentry-sdk + openai harness (no LangChain, Docker, or external databases) running OrbitContinuityAgent across a synthetic 3-turn Gateway v2.4 routing decision and two daemon restarts ( --mode before vs --mode after ). Real local open-weight execution on Qwen4-35B-A3B-oQ4e-mtp served via oMLX ( http://127.0.0.1:8000/v1 ), which natively exposes real hardware paged Prefix KV-Cache telemetry ( usage.prompt_tokens_details.cached_tokens ) alongside streaming Time-to-First-Token ( ttft_ms ). Deterministic --backend mock mode for &lt;1s CI verification and offline exploration without a GPU. Zero-build static side-by-side Sentry Span Waterfall UI ( docs/index.html ) featuring synchronized ▶ Replay Timeline playback, a span attribute/payload inspector, a byte-level Prompt Prefix Diff view, and Turn 3 memory accuracy verification. Demo Interactive Side-by-Side Trace Waterfall (Live Web Demo): https://dreaifekks.github.io/agent-continuity-trace/ Walkthrough Video (32s MP4): docs/assets/demo-walkthrough.mp4 You can also launch the interactive visualization locally against the recorded Qwen4-35B-A3B live trace: uv sync uv run continuity-trace serve --port 8765 # Open http://127.0.0.1:8765/ and click "▶ Replay Timeline" Code Benchmark & Visualization Repository (Apache-2.0): dreaifekks/agent-continuity-trace Upstream Open-Source Systems Analyzed: Hebi8/hebi8-Orbit · Hebi8/hebi8-spine Run the full Before/After benchmark offline in under a second, or live against a local OpenAI-compatible server with real Sentry ingestion: # 1. Offline deterministic check + Sentry Transport & Privacy Gate tests uv run pytest # 2. Live run on local oMLX (Qwen4-35B-A3B-oQ4e-mtp) with Sentry tracing enabled export SENTRY_DSN = "https://&lt;key&gt;@&lt;org&gt;.ingest.sentry.io/&lt;project&gt;" uv run continuity-trace run --mode both --backend live \ --base-url http://127.0.0.1:8000/v1 \ --model Qwen4-35B-A3B-oQ4e-mtp How I Traced My Agent with Sentry I instrumented OrbitContinuityAgent directly against Sentry's OpenTelemetry-aligned gen_ai.* semantic conventions in src/continuity_trace/tracing.py : Hierarchy & trace isolation per turn : Each turn calls sentry_sdk.new_trace() before opening its root gen_ai.invoke_agent span, so Turn 1, Turn 2, and Turn 3 (and --mode before vs --mode after ) each receive a distinct trace_id while staying linked across restarts via the shared gen_ai.conversation.id in Sentry's Agent Conversations view. Sibling LLM spans: gen_ai.chat carrying gen_ai.operation.name="chat" , gen_ai.provider.name , gen_ai.request.model , gen_ai.response.model , gen_ai.request.messages , gen_ai.response.text , gen_ai.usage.input_tokens , gen_ai.usage.output_tokens , gen_ai.usage.cache_read.input_tokens , and gen_ai.response.time_to_first_token . Sibling tool spans: gen_ai.execute_tool carrying gen_ai.operation.name="execute_tool" , gen_ai.tool.name , gen_ai.tool.arguments / gen_ai.tool.call.arguments , and gen_ai.tool.result / gen_ai.tool.call.result . Long message/argument strings are clipped at leaf nodes before json.dumps() so every serialized attribute remains valid JSON. Every failed validation, stale MCP handle, async Stage-0 authority drop, and exit-0-masked unbound PID error marks the span with SpanStatus.ERROR and sentry.status_code="internal_error" . Preventing duplicate nested gen_ai.chat and stdlib subprocess noise : When using the openai Python client inside a custom agent loop, Sentry's automatic OpenAIIntegration creates its own gen_ai.chat span underneath manual spans (double-counting token usage), while StdlibIntegration records OS subprocess probes during HTTP client startup (which can leak local interpreter paths). We target sentry-sdk&gt;=3.0.0 (verified on 3.1.0 ), explicitly disable [OpenAIIntegration(), StdlibIntegration()] , set server_name="continuity-bench" to keep local hostnames out of telemetry, and assert zero nested gen_ai.chat spans, 6 distinct per-turn trace_id s, and json.loads() validity across all captured wire envelopes via a custom in-memory Transport in tests/test_privacy_and_spans.py . import sentry_sdk from sentry_sdk . integrations . openai import OpenAIIntegration from sentry_sdk . integrations . stdlib import StdlibIntegration sentry_sdk . init ( dsn = os . environ [ "SENTRY_DSN" ] , traces_sample_rate = 1.0 , server_name = "continuity-bench" , disabled_integrations = [ OpenAIIntegration ( ) , StdlibIntegration ( ) ] , data_collection = { "gen_ai" : { "inputs" : True , "outputs" : True } } , ) # Start a distinct trace_id per turn while sharing gen_ai.conversation.id sentry_sdk . new_trace ( ) with recorder . invoke_agent ( turn = turn , turn_label = "Daemon Restart & Recovery" , user_input = user_prompt , mcp_server_name = ledger . active_mcp_server , ) as root_span : with recorder . chat ( turn = turn , provider_name = "omlx" , model = "Qwen4-35B-A3B-oQ4e-mtp" , messages = messages , step_index = step , ) as chat_span : # Populates gen_ai.usage.input_tokens, gen_ai.usage.cache_read.input_tokens, # and gen_ai.response.time_to_first_token from streaming oMLX usage . . . with recorder . execute_tool ( turn = turn , tool_name = tool_name , arguments = args ) as tool_span : if not ok : tool_span . fail ( error_type , payload [ "message" ] ) What the Traces Showed To keep real operational telemetry strictly separate from controlled benchmark measurements, the two tables below are reported independently with explicit measurement scopes. 1. Real-World Production Telemetry ( Hebi8/hebi8-Orbit & Hebi8/hebi8-spine ) Scope: Read-only audit across 25,715 archived sessions (1,486 active-generation hub sessions / 19,713 messages) and a single 50-turn, 5.2-day continuous coordinator session (67 attempts, 181.92M total tokens). Failure Pattern Upstream Location Measured Production Impact Random orbit&lt;8-hex&gt; MCP namespace rotation hebi8-Orbit/internal/runner/session_config.go 22 distinct MCP names in one session; 27 cache_read=0 cliffs (up to 347,765 → 0 ); 6.06M / 7.56M (80.2%) uncached input tokens; 26 redundant schema reads Cross-task XML envelope bloat & empty polls hebi8-Orbit/internal/hub/working_view.go 86.0% envelope tax (human text was 7,920 B / 56,452 B = 14.0% ); 87.5% (49/56) empty bus_read calls; 26.5% (121/457) LLM steps spent on bus protocol 700-unit WorkingView head truncation hebi8-Orbit/internal/hub/working_view.go Silently dropped bytes 0..3934 ( 79.4% ) of a 4,957 B user proposal on lease handover, erasing points 1–4 and inverting routing priorities Hidden h8s_record caps & async Stage-0 drops hebi8-spine/internal/record/ 54 / 103 (52.4%) calls errored ( 48 field-length caps); 18 / 49 queued receipts later rejected ( missing_human_authority ), leaving 31 applied overall ( 5 / 22 in the recent audited window) Stale PID unbind & strict AND recall amnesia hebi8-spine/internal/mcp/ 11 / 174 wake recalls failed caller is not bound to a session (outer exit 0 ); 92.3% (60/65) &gt;=4 -word queries returned 0 hits ; only 4 / 50 (8.0%) turns ever called recall 2. Controlled 3-Turn Benchmark on Local Qwen4-35B-A3B-oQ4e-mtp ( oMLX ) Scope: Synthetic Gateway v2.4 routing decision ( us-west-relay primary interactive route; eu-bulk-node offline batch-processing fallback only) run live on local Apple Silicon oMLX with temperature=0.0 . gen_ai.usage.cache_read.input_tokens comes directly from oMLX hardware paged KV-cache ( usage.prompt_tokens_details.cached_tokens ). Metric ( Qwen4-35B-A3B-oQ4e-mtp · oMLX live) --mode before --mode after Delta Total Input Tokens 125,933 22,997 -81.7% Uncached Input Tokens 16,954 4,474 -73.6% Output Tokens 6,421 1,117 -82.6% Post-Restart Prefix KV-Cache Hit Rate (Turn 2 & 3 first step) 12.8% (516-tok tool preamble only) 91.4% +78.6pp Turn 2 Restart TTFT / Turn 3 Resume TTFT 2.51s / 4.45s 1.62s / 1.23s -35.5% / -72.4% LLM Calls / Tool Calls 20 / 21 6 / 3 -70.0% / -85.7% Broken Tool Calls ( internal_error ) 15 0 -100% Silent Async Ledger Drops / Persisted Notes 1 drop / 0 persisted 0 drops / 1 verified 100% persisted End-to-End 3-Turn Latency 110.45s 25.54s -76.9% Turn 3 Runbook Memory Accuracy FAIL (amnesia) PASS (2/2 nodes verified) Amnesia fixed Why overall cache hit rate alone can mislead: In --mode before , the overall aggregate cache hit rate ( 86.5% ) looks higher than --mode after ( 80.5% )— because Turn 1 burned 8 intra-turn h8s_record retry loops replaying the same bloated 5,200–10,200 token prompt! Only by inspecting per-span gen_ai.usage.cache_read.input_tokens across the restart boundary in Sentry do you catch the real cliff: on Turn 2 ( 516 / 3,032 = 17.0% , 2.51s TTFT) and Turn 3 ( 516 / 5,032 = 10.3% , 4.45s TTFT), only the 516-token Qwen tool-definition preamble survived in hardware KV-cache before hitting byte 59 ( orbit522b64e8 → orbitef7aeb8f → orbit9c41d20e ). Pinning the static orbit namespace lifted post-restart KV-cache hit rate from 12.8% to 91.4% ( +78.6pp ), while the combined fixes (removing the Turn 1 XML envelope, eliminating blind tool retries, and keeping the prefix byte-stable) cut total uncached input tokens by 73.6% ( 16,954 → 4,474 ) and end-to-end latency by 76.9% ( 110.45s → 25.54s ). Four Root Causes—and One Unexpected Live-Model Discovery Byte-level prefix stability matters more than prompt cleverness. Rotating orbit522b64e8 → orbitef7aeb8f mutated the system prompt at byte 59. On local oMLX (warm-loaded via a 1-token pre-benchmark ping so model startup does not skew either run), only the 516-token Qwen tool-definition preamble survived in cache while the entire system prompt and conversation history dropped to cold prefill on Turn 2 and Turn 3, spiking post-restart TTFT ( 2.51s / 4.45s ). Pinning a single static orbit MCP namespace preserved 91.4% post-restart hardware KV-cache hit rate across Turns 2 and 3 ( 6,949 shared header bytes) and brought Turn 3 TTFT down to 1.23s . Envelope placement taxes both tokens and attention. Prepending 18 passive cross-task XML threads before a 200-word human decision inflated Turn 1 input to 5,234 tokens and forced an empty bus_read . Replacing the envelope with a trailing single-line [state_ref: inbox=0 unread; memory=active; ledger=synced] eliminated the cold prefill tax and cut empty mailbox polling to zero. Character limits alone are not enough for open-weight models—word budgets are. During our first live Qwen4-35B-A3B run in --mode after , declaring maxLength: 180 in JSON Schema still triggered a deterministic 6-step blind retry loop at temperature=0.0 where the model kept emitting a 216-character tech_why string because subword tokenizers do not count characters! Adding concrete word budgets ( &lt;=7 words , &lt;=18 words , &lt;=10 words ) directly alongside maxLength —plus single-pass aggregate validation and synchronous verified persistence—collapsed Turn 1 to 1 single green h8s_record span with 0 retries . Silent async rejections look green until you trace the verification span. On Turn 1 of --mode before , after 8 red FieldLengthExceeded retries, h8s_record returned {"status": "queued", "op_id": "op_80540009"} and the assistant explicitly confirmed to the operator: "The architectural decision has been successfully recorded into durable memory (op_id: op_80540009, status: queued)." Right alongside it in the same Turn 1 trace, the red spine_stage0_verify span recorded missing_human_authority with persisted_notes: 0 . On Turn 2, after stale MCP handle failures, an unbound-PID recall error, and two 0 -hit recalls, the agent even exhausted its 6-step tool retry budget trying to re-record from truncated context; on Turn 3, recall returned 0 hits and the model could not confirm us-west-relay . Combining synchronous persistence verification, automatic PID session rebinding, and progressive N-1 quorum recall restored 100% runbook accuracy on Turn 3. Traces and Screenshots 1. Sentry Explore → Agents Overview (Before vs After Side-by-Side) Across the 6 per-turn agent runs ( 28 tool calls), Sentry's Explore → Agents view contrasts the unfixed 3-turn session ( conv_before_d82473f8 : 1.80min , 21 messages, 17 tool errors) directly against the fixed continuity run ( conv_after_3b6d835a : 29.00s , 7 messages): 2. Sentry Agent Activity Timeline — Turn 1 Hidden-Cap Retry Snowball ( --mode before ) In Sentry's Agent Activity timeline for Turn 1, each single-field FieldLengthExceeded error on h8s_record forces another Qwen4-35B-A3B-oQ4e-mtp generation as input context snowballs step by step ( 5.3K → 6.2K → 7.1K → 7.8K → 8.5K → 9.1K → 9.6K → 10.1K tokens): 3. Sentry AI Spans Waterfall Across Daemon Restart — Turn 2 Before ( 27.86s , 22 Spans) vs After ( 11.77s , 6 Spans) On Turn 2 (immediately after daemon restart), --mode before suffers a cold prefix prefill cliff, stale orbit522b64e8__bus_read and read_mcp_schema errors, an exit-0-masked SessionUnboundError , and empty strict- AND h8s_recall loops. With the static orbit namespace and automatic session rebind ( --mode after ), Turn 2 collapses into 6 clean spans ( 91.4% hardware KV-cache hit): 4. Sentry Agent Conversations View ( gen_ai.conversation.id ) — Before ( 146K Tokens, 17 Errors) vs After ( 28K Tokens, Verified Policy) Grouping all 3 turns by gen_ai.conversation.id exposes the full multi-turn trajectory—from Turn 1's XML envelope tax and single-field retry loop ( conv_before_d82473f8 ) to Turn 1's verified durable policy table ( note_20261226_route01 in conv_after_3b6d835a ): 5. Byte-Level System Header Prefix Diff & Separated Production Telemetry ( docs/index.html ) Our static side-by-side waterfall viewer pinpoints the exact byte-59 divergence ( orbit522b64e8 → orbitef7aeb8f ) that invalidated hardware KV-cache across restarts: Bonus This project directly targets all three Sentry Agent Tracing bonus areas: Conversations ( gen_ai.conversation.id ): Every gen_ai.invoke_agent , gen_ai.chat , and gen_ai.execute_tool span carries the shared gen_ai.conversation.id across all three turns and both daemon restarts. Linking Turn 1's false-positive queued receipt directly to Turn 3's empty recall inside one conversation transcript is what turned an invisible "model seemed forgetful" hunch into a reproducible root-cause chain. Broken tool calls ( gen_ai.execute_tool error spans): Sentry's error status on execute_tool spans caught four distinct classes of tool failures that outer CLI exit codes hid: (1) single-field short-circuit FieldLengthExceeded retry ladders, (2) async spine_stage0_verify AuthorityRejectedError silent drops, (3) ToolNotEnabledError and FileNotFoundError caused by rotated orbit&lt;8-hex&gt; MCP namespaces, and (4) SessionUnboundError stale launcher PID failures whose shell wrapper returned exit 0 . Wasted tokens ( gen_ai.usage.input_tokens vs gen_ai.usage.cache_read.input_tokens ): Capturing both total input tokens and real hardware oMLX cached_tokens on every gen_ai.chat span quantified two distinct token leaks: the upfront Turn 1 envelope bloat and the repeated cold prefill cliffs triggered by mutating 8 hex characters in the system header on restart.</p>
+    <p>The report highlights key developments related to "Tracing a Multi-Turn Agent's Memory Loss: Prefix Cache Cliffs, 86% Envelope Tax, and Silent Ledger Drops with Sentry", offering context for readers who want to understand the broader implications of this story as it continues to unfold.</p>
+    <p>Readers interested in the full details, including direct quotes and additional context, are encouraged to consult the original source linked at the end of this article.</p>
+  </div>
+  <div class="cta-wrap">
+    <a class="original-btn" href="https://dev.to/dreaifekks/tracing-a-multi-turn-agents-memory-loss-prefix-cache-cliffs-86-envelope-tax-and-silent-ledger-4ofj" target="_blank" rel="noopener noreferrer">
+      Read More &mdash; Original Article
+    </a>
+  </div>
+  <footer>&copy; 2026 AI News &mdash; Automated AI &amp; Tech News Platform</footer>
+</div>
+</body>
+</html>
